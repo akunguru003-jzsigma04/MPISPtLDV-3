@@ -733,7 +733,7 @@ h+=`<tr><td>${m}</td><td class="num">${i+1}</td><td class="sm">${esc(sn)}${m=='B
 T.innerHTML=h;st.sort((a,b)=>a.p-b.p);const lo=st.filter(x=>x.p<50).slice(0,4);
 $('itS').innerHTML=lo.length?'⚠️ <b>Paling perlu dibahas:</b> '+lo.map(x=>x.m+' No '+x.no+' ('+x.p+'%, '+x.n+' jawaban)').join(' • '):(st.length?'✅ Tidak ada soal dengan % benar di bawah 50%.':'Data belum cukup (minimal 3 jawaban per soal).')}
 /* ===== LAPORAN KE WALI KELAS: yang dilaporkan adalah PREDIKAT (bukan angka nilai) ===== */
-const WK={n:5,label:'Materi 6',topik:'SPtLDV Optimasi Sederhana'},WKP=['Istimewa','Baik','Perlu Bimbingan'],WKSEL={};
+const WK={n:6,label:'Materi 6',topik:'SPtLDV Optimasi Sederhana'},WKP=['Istimewa','Baik','Perlu Bimbingan'],WKSEL={};
 const wkGet=m=>{try{return JSON.parse(localStorage.getItem('mpiw_'+m)||'null')}catch(e){return null}};
 const wkSet=(m,v)=>{try{localStorage.setItem('mpiw_'+m,JSON.stringify(v))}catch(e){}};
 const wkNm=()=>{try{return JSON.parse(localStorage.getItem('mpiw_nama')||'{}')||{}}catch(e){return{}}};
